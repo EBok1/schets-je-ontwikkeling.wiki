@@ -1,1 +1,1 @@
-Welcome to the schets-je-ontwikkeling wiki!
+Maak een praatplaat waarin je jouw vooruitgang van de afgelopen sprints illustreert en je toekomstige doelen weergeeft. Het doel is om op een visueel aantrekkelijke manier te laten zien hoe je bent gegroeid en waar je tegenaan liep. 
